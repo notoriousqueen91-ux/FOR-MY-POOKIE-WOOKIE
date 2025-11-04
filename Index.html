@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I’m Sorry 💖</title>
+  <style>
+    body {
+      background: linear-gradient(180deg, #ffe6f2 0%, #ffd6eb 100%);
+      color: #5b1a40;
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      padding: 40px;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      color: #e75480;
+      margin-bottom: 10px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      max-width: 600px;
+      margin: 10px auto;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    img {
+      width: 150px;
+      margin: 20px auto;
+      display: block;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    button {
+      background-color: #e75480;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background-color: #ff88aa;
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0); opacity: 1; }
+      to { transform: translateY(-120vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <img src="https://cdn-icons-png.flaticon.com/512/742/742751.png" alt="Cute cartoon">
+
+  <h1>I’m Really Sorry 💔</h1>
+  <p>
+    I know I hurt you so badly… I’m truly sorry.<br>
+    I never meant to hurt you — it’s just that I wanted you,<br>
+    even knowing you were already occupied. 💭
+  </p>
+
+  <p>You mean more to me than words can ever say 💗</p>
+
+  <button onclick="alert('Thank you for forgiving me 😭❤️')">Forgive Me?</button>
+
+  <script>
+    // Floating heart animation
+    const hearts = ["💖","💘","💞","💓","💗"];
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+      heart.style.position = "fixed";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.top = "100vh";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+      heart.style.opacity = "0.9";
+      heart.style.animation = "floatUp 6s linear";
+      heart.style.color = "#e75480";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 700);
+  </script>
+</body>
+</html>
